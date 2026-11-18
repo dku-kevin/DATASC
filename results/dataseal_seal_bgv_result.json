@@ -1,0 +1,194 @@
+{
+  "sealVersion": "5.1.1",
+  "scheme": "BGV",
+  "plainModulus": 65537,
+  "polyModulusDegree": 8192,
+  "honest": [
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      19,
+      20,
+      21
+    ],
+    [
+      32,
+      33,
+      35
+    ]
+  ],
+  "zeroForgery": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "kernelForgery": [
+    [
+      -228,
+      8,
+      9
+    ],
+    [
+      -36,
+      20,
+      21
+    ],
+    [
+      172,
+      33,
+      35
+    ]
+  ],
+  "acceptedZero": true,
+  "acceptedPackedZero": true,
+  "acceptedKernel": true,
+  "acceptedSingleColumnKernel": true,
+  "acceptedWithoutRelinOrRotationKeys": true,
+  "acceptedPackedSingleColumnKernel": true,
+  "packedSingleColumnForgery": [
+    65493,
+    19,
+    85,
+    558,
+    6138
+  ],
+  "singleColumnHonest": [
+    [
+      13
+    ],
+    [
+      31
+    ],
+    [
+      52
+    ]
+  ],
+  "singleColumnForgery": [
+    [
+      65493
+    ],
+    [
+      19
+    ],
+    [
+      85
+    ]
+  ],
+  "acceptedPackedKernel": true,
+  "packedKernelForgery": [
+    [
+      -228,
+      8,
+      9
+    ],
+    [
+      -36,
+      20,
+      21
+    ],
+    [
+      172,
+      33,
+      35
+    ]
+  ],
+  "acceptedAdditionKernel": true,
+  "acceptedSingleColumnAdditionKernel": true,
+  "additionHonest": [
+    [
+      3,
+      3,
+      4
+    ],
+    [
+      5,
+      7,
+      7
+    ],
+    [
+      8,
+      9,
+      12
+    ]
+  ],
+  "additionForgery": [
+    [
+      54,
+      3,
+      4
+    ],
+    [
+      -90,
+      7,
+      7
+    ],
+    [
+      54,
+      9,
+      12
+    ]
+  ],
+  "singleColumnAdditionForgery": [
+    [
+      65414
+    ],
+    [
+      5
+    ],
+    [
+      62
+    ]
+  ],
+  "acceptedTwoTagKernel": true,
+  "twoTagForgery": [
+    [
+      -401,
+      8,
+      9
+    ],
+    [
+      247,
+      20,
+      21
+    ],
+    [
+      44,
+      33,
+      35
+    ]
+  ],
+  "acceptedTwoTagSingleColumnKernel": true,
+  "twoTagSingleColumnForgery": [
+    [
+      65448
+    ],
+    [
+      88
+    ],
+    [
+      55
+    ]
+  ],
+  "minKernelNoiseBudgetBits": 78,
+  "minSingleColumnNoiseBudgetBits": 121,
+  "minNoEvalKeysNoiseBudgetBits": 121,
+  "minPackedSingleColumnNoiseBudgetBits": 65,
+  "minSingleColumnAdditionNoiseBudgetBits": 121,
+  "minTwoTagNoiseBudgetBits": 28,
+  "minTwoTagSingleColumnNoiseBudgetBits": 93
+}

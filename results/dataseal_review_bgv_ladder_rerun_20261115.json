@@ -1,0 +1,257 @@
+{
+  "mode": "ladder",
+  "N": 8192,
+  "n": 6,
+  "d": 5,
+  "q": 65537,
+  "coeffBits": "BFVDefault",
+  "trials": 5,
+  "seed": 20261115,
+  "authorCode": false,
+  "relinKeys": false,
+  "galoisKeys": false,
+  "contextValid": true,
+  "sealVersion": "5.1.1",
+  "records": [
+    {
+      "trial": 0,
+      "honest": {
+        "wrong": false,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 127
+      },
+      "keepGolden": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "allRows": {
+        "wrong": true,
+        "alg4": false,
+        "appA": true,
+        "union": false,
+        "noise": 128
+      },
+      "addColumn": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 127
+      },
+      "kernel": {
+        "wrong": true,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 121
+      },
+      "reciprocalScaling": {
+        "wrong": true,
+        "accepted": true,
+        "output": [
+          8,
+          32773,
+          1764
+        ],
+        "noise": 129
+      }
+    },
+    {
+      "trial": 1,
+      "honest": {
+        "wrong": false,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 128
+      },
+      "keepGolden": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "allRows": {
+        "wrong": true,
+        "alg4": false,
+        "appA": true,
+        "union": false,
+        "noise": 128
+      },
+      "addColumn": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "kernel": {
+        "wrong": true,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 122
+      },
+      "reciprocalScaling": {
+        "wrong": true,
+        "accepted": true,
+        "output": [
+          8,
+          32773,
+          1764
+        ],
+        "noise": 129
+      }
+    },
+    {
+      "trial": 2,
+      "honest": {
+        "wrong": false,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 127
+      },
+      "keepGolden": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "allRows": {
+        "wrong": true,
+        "alg4": false,
+        "appA": true,
+        "union": false,
+        "noise": 128
+      },
+      "addColumn": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 127
+      },
+      "kernel": {
+        "wrong": true,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 121
+      },
+      "reciprocalScaling": {
+        "wrong": true,
+        "accepted": true,
+        "output": [
+          8,
+          32773,
+          1764
+        ],
+        "noise": 129
+      }
+    },
+    {
+      "trial": 3,
+      "honest": {
+        "wrong": false,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 128
+      },
+      "keepGolden": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 127
+      },
+      "allRows": {
+        "wrong": true,
+        "alg4": false,
+        "appA": true,
+        "union": false,
+        "noise": 127
+      },
+      "addColumn": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "kernel": {
+        "wrong": true,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 121
+      },
+      "reciprocalScaling": {
+        "wrong": true,
+        "accepted": true,
+        "output": [
+          8,
+          32773,
+          1764
+        ],
+        "noise": 129
+      }
+    },
+    {
+      "trial": 4,
+      "honest": {
+        "wrong": false,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 128
+      },
+      "keepGolden": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "allRows": {
+        "wrong": true,
+        "alg4": false,
+        "appA": true,
+        "union": false,
+        "noise": 128
+      },
+      "addColumn": {
+        "wrong": true,
+        "alg4": true,
+        "appA": false,
+        "union": false,
+        "noise": 128
+      },
+      "kernel": {
+        "wrong": true,
+        "alg4": true,
+        "appA": true,
+        "union": true,
+        "noise": 121
+      },
+      "reciprocalScaling": {
+        "wrong": true,
+        "accepted": true,
+        "output": [
+          8,
+          32773,
+          1764
+        ],
+        "noise": 129
+      }
+    }
+  ]
+}

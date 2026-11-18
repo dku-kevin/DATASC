@@ -1,0 +1,90 @@
+{
+  "scope": "Sequential BGV 64-image MNIST quadratic proxy with client verify/decrypt/re-encode after each operation",
+  "authorCode": false,
+  "authorModel": false,
+  "authorPacking": false,
+  "isOriginalLeNet": false,
+  "allThreeOperationsEncrypted": true,
+  "clientReencodingBetweenOperations": true,
+  "matrixVerifier": "expected checksum, returned tag, and golden row all checked",
+  "activationVerifier": "client exact modular square of accepted intermediate; stronger than printed DataSeal polynomial verifier",
+  "attackStage": "first linear response only",
+  "attackUsedSecretKey": false,
+  "field": 2013265921,
+  "polynomialDegree": 8192,
+  "securityLevel": "tc128",
+  "dimensions": {
+    "batch": 64,
+    "input": 197,
+    "hidden": 32,
+    "outputs": 10
+  },
+  "firstLinear": {
+    "honest": {
+      "accepted": true,
+      "checksumPass": 32,
+      "tagPass": 32,
+      "goldenPass": 32,
+      "total": 32
+    },
+    "forged": {
+      "accepted": true,
+      "checksumPass": 32,
+      "tagPass": 32,
+      "goldenPass": 32,
+      "total": 32
+    },
+    "changedDataRows": 29,
+    "noiseBits": {
+      "honest": 95,
+      "forged": 18
+    }
+  },
+  "square": {
+    "honestExactAccepted": true,
+    "forgedExactAccepted": true,
+    "noiseBits": {
+      "honest": 89,
+      "forged": 89
+    }
+  },
+  "finalLinear": {
+    "honest": {
+      "accepted": true,
+      "checksumPass": 10,
+      "tagPass": 10,
+      "goldenPass": 10,
+      "total": 10
+    },
+    "forged": {
+      "accepted": true,
+      "checksumPass": 10,
+      "tagPass": 10,
+      "goldenPass": 10,
+      "total": 10
+    },
+    "noiseBits": {
+      "honest": 96,
+      "forged": 96
+    }
+  },
+  "honestLogitsMatchPlainOracle": true,
+  "forgedLogitsMatchPlainOracle": true,
+  "honestPredictionsMatchPlainOracle": true,
+  "forgedPredictionsMatchPlainOracle": true,
+  "honestCorrect": 60,
+  "predictionsChanged": 24,
+  "correctToChanged": 22,
+  "witness": {
+    "sampleIndex": 0,
+    "label": 7,
+    "honest": 7,
+    "forged": 2
+  },
+  "seconds": {
+    "first": 8.5190459,
+    "square": 1.2652885,
+    "final": 1.4248548,
+    "total": 11.2314035
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "q": 65537,
+  "shape": [
+    6,
+    5,
+    3
+  ],
+  "trials": 2000,
+  "counts": {
+    "honest": {
+      "wrong": 0,
+      "alg4": 2000,
+      "appA": 2000,
+      "union": 2000
+    },
+    "wrongB_keep_golden": {
+      "wrong": 2000,
+      "alg4": 2000,
+      "appA": 0,
+      "union": 0
+    },
+    "add_input_column": {
+      "wrong": 2000,
+      "alg4": 2000,
+      "appA": 0,
+      "union": 0
+    },
+    "wrongB_all_rows": {
+      "wrong": 2000,
+      "alg4": 0,
+      "appA": 2000,
+      "union": 0
+    },
+    "kernel": {
+      "wrong": 2000,
+      "alg4": 2000,
+      "appA": 2000,
+      "union": 2000
+    }
+  }
+}

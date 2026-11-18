@@ -1,0 +1,53 @@
+{
+  "independent_processes_per_size": 3,
+  "results": [
+    {
+      "rows": 3,
+      "columns": 1,
+      "medianHonestMs": 16.75,
+      "medianAttackMs": 9.902,
+      "minNoiseBits": 121,
+      "allIncorrectAndAccepted": true
+    },
+    {
+      "rows": 8,
+      "columns": 1,
+      "medianHonestMs": 36.023,
+      "medianAttackMs": 26.299,
+      "minNoiseBits": 121,
+      "allIncorrectAndAccepted": true
+    },
+    {
+      "rows": 16,
+      "columns": 1,
+      "medianHonestMs": 59.868,
+      "medianAttackMs": 50.147,
+      "minNoiseBits": 121,
+      "allIncorrectAndAccepted": true
+    },
+    {
+      "rows": 32,
+      "columns": 1,
+      "medianHonestMs": 112.281,
+      "medianAttackMs": 101.673,
+      "minNoiseBits": 121,
+      "allIncorrectAndAccepted": true
+    },
+    {
+      "rows": 64,
+      "columns": 1,
+      "medianHonestMs": 213.51,
+      "medianAttackMs": 201.802,
+      "minNoiseBits": 121,
+      "allIncorrectAndAccepted": true
+    },
+    {
+      "rows": 128,
+      "columns": 1,
+      "medianHonestMs": 421.925,
+      "medianAttackMs": 399.169,
+      "minNoiseBits": 121,
+      "allIncorrectAndAccepted": true
+    }
+  ]
+}

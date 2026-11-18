@@ -1,0 +1,82 @@
+{
+  "source": "DataSeal Algorithms 1 and 4 plus Appendix A, independent BGV reproduction",
+  "nodeSealVersion": "5.1.1",
+  "scheme": "BGV",
+  "plainModulus": 65537,
+  "polyModulusDegree": 2048,
+  "securityLevel": "tc128",
+  "inputShape": [
+    3,
+    4
+  ],
+  "outputShape": [
+    3,
+    1
+  ],
+  "publicBasisColumns": 3,
+  "hasPrivateDataColumn": true,
+  "A": [
+    [
+      1,
+      0,
+      0,
+      7
+    ],
+    [
+      0,
+      1,
+      0,
+      11
+    ],
+    [
+      0,
+      0,
+      1,
+      13
+    ]
+  ],
+  "B": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "k": [
+    3,
+    5,
+    7
+  ],
+  "alpha": 13,
+  "inputTag": [
+    3,
+    5,
+    7,
+    167
+  ],
+  "honestPlain": [
+    37,
+    58,
+    69
+  ],
+  "forgedPlain": [
+    42,
+    55,
+    69
+  ],
+  "error": [
+    5,
+    65534,
+    0
+  ],
+  "checksum": 884,
+  "golden": 11492,
+  "distributionFreeForEveryNonzeroEvenLengthKey": false,
+  "oddLengthUniformKeySuccessFormula": "1-q^-2",
+  "ciphertextCiphertextMultiplicationsInForgery": 0,
+  "ciphertextPlaintextMultiplicationsInForgery": 0,
+  "ciphertextAdditionsOrSubtractionsInForgery": 2,
+  "noRelinKeysGenerated": true,
+  "noRotationKeysGenerated": true,
+  "minNoiseBits": 6,
+  "acceptedIncorrect": true
+}

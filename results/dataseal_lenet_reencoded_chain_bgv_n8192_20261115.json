@@ -1,0 +1,259 @@
+{
+  "scope": "Independent full LeNet-like client-mediated inference chain",
+  "authorCode": false,
+  "authorModel": false,
+  "authorPacking": false,
+  "originalLeNet": false,
+  "firstConvolution": "actual separate BGV run, verified and decrypted from saved transcript",
+  "firstConvolutionPolynomialDegree": 8192,
+  "firstConvolutionField": 65537,
+  "firstConvolutionChecksAccepted": true,
+  "firstConvolutionChangedEntries": 119,
+  "subsequentField": 2013265921,
+  "subsequentPolynomialDegree": 8192,
+  "securityLevel": "tc128",
+  "encryptedOperations": [
+    "square1",
+    "pool1",
+    "conv2",
+    "square2",
+    "pool2",
+    "fc1",
+    "fc2",
+    "fc3"
+  ],
+  "clientOperations": [
+    "first-convolution bias and fixed-point normalization",
+    "ReLU after fc1",
+    "ReLU after fc2"
+  ],
+  "verifier": "matrix checksum+returned tag+golden; exact square relative to accepted state",
+  "allDownstreamEncryptedOperationsVerified": true,
+  "sampleIndex": 0,
+  "trueLabel": 7,
+  "honestPrediction": 7,
+  "forgedPrediction": 5,
+  "honestLogits": [
+    -0.8983001708984375,
+    -4.3876190185546875,
+    3.218292236328125,
+    0.7894744873046875,
+    -6.72216796875,
+    -2.1748504638671875,
+    -12.773849487304688,
+    10.787399291992188,
+    -1.8892364501953125,
+    2.426483154296875
+  ],
+  "forgedLogits": [
+    -125.90524291992188,
+    -208.95689392089844,
+    153.96974182128906,
+    228.1142578125,
+    -445.05389404296875,
+    286.2597198486328,
+    -273.8857116699219,
+    115.60508728027344,
+    32.757232666015625,
+    -156.81329345703125
+  ],
+  "stages": {
+    "honest": {
+      "square1": {
+        "operation": "BGV square",
+        "rows": 576,
+        "channels": 6,
+        "exactAccepted": true,
+        "minimumNoiseBits": 90,
+        "seconds": 0.1245925
+      },
+      "pool1": {
+        "operation": "BGV matrix product",
+        "rows": 144,
+        "inner": 24,
+        "outputs": 6,
+        "checksumPass": 6,
+        "tagPass": 6,
+        "goldenPass": 6,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 98,
+        "seconds": 0.235128
+      },
+      "conv2": {
+        "operation": "BGV matrix product",
+        "rows": 64,
+        "inner": 151,
+        "outputs": 16,
+        "checksumPass": 16,
+        "tagPass": 16,
+        "goldenPass": 16,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 95,
+        "seconds": 4.4403641
+      },
+      "square2": {
+        "operation": "BGV square",
+        "rows": 64,
+        "channels": 16,
+        "exactAccepted": true,
+        "minimumNoiseBits": 90,
+        "seconds": 0.292161
+      },
+      "pool2": {
+        "operation": "BGV matrix product",
+        "rows": 16,
+        "inner": 64,
+        "outputs": 16,
+        "checksumPass": 16,
+        "tagPass": 16,
+        "goldenPass": 16,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 98,
+        "seconds": 0.6046289
+      },
+      "fc1": {
+        "operation": "BGV matrix product",
+        "rows": 1,
+        "inner": 257,
+        "outputs": 120,
+        "checksumPass": 120,
+        "tagPass": 120,
+        "goldenPass": 120,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 95,
+        "seconds": 42.955485
+      },
+      "relu1": {
+        "operation": "exact client ReLU after verified fc1",
+        "entries": 120
+      },
+      "fc2": {
+        "operation": "BGV matrix product",
+        "rows": 1,
+        "inner": 121,
+        "outputs": 84,
+        "checksumPass": 84,
+        "tagPass": 84,
+        "goldenPass": 84,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 96,
+        "seconds": 14.5920362
+      },
+      "relu2": {
+        "operation": "exact client ReLU after verified fc2",
+        "entries": 84
+      },
+      "fc3": {
+        "operation": "BGV matrix product",
+        "rows": 1,
+        "inner": 85,
+        "outputs": 10,
+        "checksumPass": 10,
+        "tagPass": 10,
+        "goldenPass": 10,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 96,
+        "seconds": 1.7975908
+      }
+    },
+    "forged": {
+      "square1": {
+        "operation": "BGV square",
+        "rows": 576,
+        "channels": 6,
+        "exactAccepted": true,
+        "minimumNoiseBits": 90,
+        "seconds": 0.1093043
+      },
+      "pool1": {
+        "operation": "BGV matrix product",
+        "rows": 144,
+        "inner": 24,
+        "outputs": 6,
+        "checksumPass": 6,
+        "tagPass": 6,
+        "goldenPass": 6,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 98,
+        "seconds": 0.2261346
+      },
+      "conv2": {
+        "operation": "BGV matrix product",
+        "rows": 64,
+        "inner": 151,
+        "outputs": 16,
+        "checksumPass": 16,
+        "tagPass": 16,
+        "goldenPass": 16,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 95,
+        "seconds": 4.3627534
+      },
+      "square2": {
+        "operation": "BGV square",
+        "rows": 64,
+        "channels": 16,
+        "exactAccepted": true,
+        "minimumNoiseBits": 90,
+        "seconds": 0.2923961
+      },
+      "pool2": {
+        "operation": "BGV matrix product",
+        "rows": 16,
+        "inner": 64,
+        "outputs": 16,
+        "checksumPass": 16,
+        "tagPass": 16,
+        "goldenPass": 16,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 98,
+        "seconds": 0.5965649
+      },
+      "fc1": {
+        "operation": "BGV matrix product",
+        "rows": 1,
+        "inner": 257,
+        "outputs": 120,
+        "checksumPass": 120,
+        "tagPass": 120,
+        "goldenPass": 120,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 95,
+        "seconds": 42.5836174
+      },
+      "relu1": {
+        "operation": "exact client ReLU after verified fc1",
+        "entries": 120
+      },
+      "fc2": {
+        "operation": "BGV matrix product",
+        "rows": 1,
+        "inner": 121,
+        "outputs": 84,
+        "checksumPass": 84,
+        "tagPass": 84,
+        "goldenPass": 84,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 96,
+        "seconds": 14.6108488
+      },
+      "relu2": {
+        "operation": "exact client ReLU after verified fc2",
+        "entries": 84
+      },
+      "fc3": {
+        "operation": "BGV matrix product",
+        "rows": 1,
+        "inner": 85,
+        "outputs": 10,
+        "checksumPass": 10,
+        "tagPass": 10,
+        "goldenPass": 10,
+        "exactPlainOracle": true,
+        "minimumNoiseBits": 96,
+        "seconds": 1.7809829
+      }
+    }
+  },
+  "totalSeconds": 129.6141387
+}

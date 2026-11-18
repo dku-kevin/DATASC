@@ -1,0 +1,88 @@
+{
+  "mode": "tight",
+  "N": 4096,
+  "n": 8,
+  "d": 8,
+  "q": 65537,
+  "coeffBits": "BFVDefault",
+  "trials": 8,
+  "seed": 20261115,
+  "authorCode": false,
+  "relinKeys": false,
+  "galoisKeys": false,
+  "contextValid": true,
+  "sealVersion": "5.1.1",
+  "records": [
+    {
+      "trial": 0,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    },
+    {
+      "trial": 1,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 27,
+      "forgedNoise": 22
+    },
+    {
+      "trial": 2,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    },
+    {
+      "trial": 3,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    },
+    {
+      "trial": 4,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    },
+    {
+      "trial": 5,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    },
+    {
+      "trial": 6,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    },
+    {
+      "trial": 7,
+      "honestCorrect": true,
+      "attackDecodesToIntended": true,
+      "wrongAccepted": true,
+      "honestNoise": 26,
+      "forgedNoise": 21
+    }
+  ],
+  "summary": {
+    "honestCorrect": 8,
+    "intendedForgery": 8,
+    "wrongAccepted": 8,
+    "minHonestNoise": 26,
+    "minForgedNoise": 21
+  }
+}

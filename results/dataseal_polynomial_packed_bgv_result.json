@@ -1,0 +1,67 @@
+{
+  "nodeSealVersion": "5.1.1",
+  "scheme": "BGV",
+  "plainModulus": 65537,
+  "polyModulusDegree": 8192,
+  "power": 2,
+  "special": {
+    "input": [
+      2,
+      32769
+    ],
+    "inputProduct": 1,
+    "golden": 49,
+    "honestValues": [
+      4,
+      49153,
+      49
+    ],
+    "forgedValues": [
+      49153,
+      4,
+      49
+    ],
+    "zeroedDataValues": [
+      0,
+      0,
+      49
+    ],
+    "zeroedDataPrintedAccepted": true,
+    "zeroedDataNoiseBits": 96,
+    "printedHonestAccepted": true,
+    "printedForgeryAccepted": true,
+    "correctedHonestAccepted": true,
+    "correctedForgeryAccepted": true,
+    "forgedNoiseBits": 95
+  },
+  "generic": {
+    "input": [
+      2,
+      3
+    ],
+    "inputProduct": 6,
+    "golden": 1764,
+    "honestValues": [
+      4,
+      9,
+      1764
+    ],
+    "forgedValues": [
+      9,
+      4,
+      1764
+    ],
+    "zeroedDataValues": [
+      0,
+      0,
+      1764
+    ],
+    "zeroedDataPrintedAccepted": false,
+    "zeroedDataNoiseBits": 96,
+    "printedHonestAccepted": false,
+    "printedForgeryAccepted": false,
+    "correctedHonestAccepted": true,
+    "correctedForgeryAccepted": true,
+    "forgedNoiseBits": 95
+  }
+}

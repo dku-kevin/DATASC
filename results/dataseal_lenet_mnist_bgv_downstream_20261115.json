@@ -1,0 +1,14 @@
+{
+  "scope": "BGV encrypted first convolution, actual decrypted first-layer output, plaintext downstream LeNet-like proxy",
+  "authorCode": false,
+  "fullNetworkEncrypted": false,
+  "sampleIndex": 0,
+  "trueLabel": 7,
+  "honestPredictionFromBgvDecryption": 7,
+  "forgedPredictionFromBgvDecryption": 5,
+  "firstLayerMatchesExactModularProduct": true,
+  "forgedFirstLayerMatchesEncryptedKernelFormula": true,
+  "allSixFilterChecksumsPreserved": true,
+  "allSixFilterGoldensPreserved": true,
+  "changedFirstFilterEntries": 119
+}

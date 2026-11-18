@@ -1,0 +1,16 @@
+{
+  "name": "dataseal-equation-cryptanalysis-artifact",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent SEAL/BGV tests of published DataSeal verification equations",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "node-seal": "5.1.1"
+  },
+  "scripts": {
+    "smoke": "node dataseal_symplectic_basis_bgv.js 2048 4",
+    "check-results": "python verify_artifact.py"
+  }
+}

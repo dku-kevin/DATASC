@@ -1,0 +1,50 @@
+{
+  "scope": "independently trained plaintext LeNet-like MNIST downstream proxy; first convolution modular DataSeal checks",
+  "not_author_code": true,
+  "not_full_fhe_inference": true,
+  "architecture": "conv5x5(1,6)-square-avgpool-conv5x5(6,16)-square-avgpool-fc120-ReLU-fc84-ReLU-fc10",
+  "train_samples": 20000,
+  "train_epochs": 2,
+  "losses": [
+    0.9692360569477081,
+    0.2940527134895325
+  ],
+  "test_prefix": 300,
+  "tested_nonzero_kernel": 300,
+  "float_correct": 288,
+  "quantized_correct": 289,
+  "float_quantized_prediction_agreement": 299,
+  "first_conv_centered_wrap_samples": 0,
+  "field": 65537,
+  "input_scale": 255,
+  "weight_scale": 16,
+  "fixed_public_attack_scalars": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "outcomes": {
+    "1": {
+      "eligible": 289,
+      "label_changed": 251,
+      "wrong_accepted": 289
+    },
+    "2": {
+      "eligible": 289,
+      "label_changed": 235,
+      "wrong_accepted": 289
+    },
+    "4": {
+      "eligible": 289,
+      "label_changed": 249,
+      "wrong_accepted": 289
+    },
+    "8": {
+      "eligible": 289,
+      "label_changed": 245,
+      "wrong_accepted": 289
+    }
+  },
+  "transcript_saved": true
+}

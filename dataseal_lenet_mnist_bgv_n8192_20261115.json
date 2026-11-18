@@ -1,0 +1,30 @@
+{
+  "source": "Independent first-convolution BGV witness for MNIST LeNet-like proxy",
+  "authorCode": false,
+  "fullNetworkEncrypted": false,
+  "field": 65537,
+  "polynomialDegree": 8192,
+  "securityLevel": "tc128",
+  "packing": "one augmented ciphertext per input column",
+  "sampleIndex": 0,
+  "trueLabel": 7,
+  "quantizedPrediction": 7,
+  "forgedPrediction": 5,
+  "dimensions": {
+    "rows": 576,
+    "inner": 25,
+    "outputChannels": 6
+  },
+  "changedFirstChannelEntries": 119,
+  "honestCorrect": true,
+  "forgeryDecryptsAsIntended": true,
+  "allChecksAccepted": true,
+  "minimumHonestNoiseBits": 126,
+  "minimumOutputNoiseBits": 76,
+  "honestEvaluationMs": 180.7471,
+  "forgeryMs": 180.3721,
+  "galoisKeysRequired": true,
+  "relinearizationKeysGenerated": false,
+  "forgedAdditionalCiphertextMultiplications": 2,
+  "forgedRotations": 22
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "Complete BGV one-layer MNIST inference with final-output DataSeal verification",
+  "authorCode": false,
+  "authorModel": false,
+  "fullModelEncrypted": true,
+  "field": 65537,
+  "polynomialDegree": 8192,
+  "securityLevel": "tc128",
+  "packing": "one augmented ciphertext per image feature; 64 image rows",
+  "dimensions": {
+    "rows": 64,
+    "inputFeatures": 197,
+    "classes": 10
+  },
+  "publicPreprocessing": "2x2 average pooling before encryption",
+  "attackedPublicPixelPair": [
+    80,
+    110
+  ],
+  "attackUsedSecretKey": false,
+  "honestCorrect": true,
+  "forgeryDecryptsAsIntended": true,
+  "allChecksAccepted": true,
+  "changedLogitRows": 29,
+  "eligibleCorrect": 54,
+  "changedAmongEligible": 7,
+  "changedAmongAll": 10,
+  "witness": {
+    "sampleIndex": 11,
+    "trueLabel": 6,
+    "honestPrediction": 6,
+    "forgedPrediction": 0
+  },
+  "minimumHonestNoiseBits": 124,
+  "minimumForgedNoiseBits": 78,
+  "honestEvaluationMs": 2255.2434,
+  "forgeryMs": 106.2346,
+  "attackerRotations": 14,
+  "attackerCiphertextMultiplications": 2,
+  "galoisKeysRequired": true,
+  "relinearizationKeysGenerated": false
+}

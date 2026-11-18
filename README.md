@@ -118,4 +118,3 @@ internal review notes, manuscript revision files, rendered pages, compiler
 output, repeated failed probes, and redundant experiment JSON. The source
 scripts retain comments that explain attack inputs, client/server separation,
 packing, assertions, and known limitations.
-
