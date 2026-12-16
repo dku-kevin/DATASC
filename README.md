@@ -110,6 +110,24 @@ above is the accepted multi-operation witness. After retraining the
 LeNet-like proxy, run `python dataseal_lenet_chain_export.py` before its BGV
 chain to regenerate the quantized weight fixture.
 
+## License and data provenance
+
+The original DATASC code, documentation, generated result records, and
+independently trained model checkpoint are released under the [MIT License](LICENSE)
+to the extent that the DATASC authors hold the relevant rights. The license
+does not relicense third-party material.
+
+Three saved transcripts contain transformed MNIST image values and labels:
+`dataseal_full_fhe_mnist_transcript_20261115.json`,
+`dataseal_lenet_mnist_bgv_transcript_20261115.json`, and
+`dataseal_linear_mnist_transcript_20261115.json`. Rights in these
+MNIST-derived values remain subject to the [MNIST dataset terms](https://keras.io/api/datasets/mnist/)
+(CC BY-SA 3.0); the MIT grant applies only to our original contributions to
+those files. The original MNIST dataset is not included. External dependencies,
+including node-seal, Microsoft SEAL, NumPy, PyTorch, and torchvision, retain
+their own licenses and are not bundled here. No DataSeal-author source code is
+included.
+
 ## What is intentionally absent
 
 The package excludes third-party paper PDFs, the MNIST dataset, virtual
